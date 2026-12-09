@@ -170,6 +170,6 @@ Tecnologias e ferramentas com as quais tenho contato durante minha formação ac
 
 <sub>“Todo projeto é uma oportunidade para aprender, criar e evoluir.”</sub>
 
-<img width="1672" height="291" src="./assets/banner-despedida.png" alt="Até a próxima!" />
+<img width="100%" src="./assets/banner-despedida-v2.png" alt="Até a próxima!" />
 
 </div>
