@@ -3,7 +3,7 @@
 
 <!-- ================= BANNER PRINCIPAL ================= -->
 
-<img width="1672" height="701" alt="Banner principal do perfil de Vitória Camargo" src="https://github.com/user-attachments/assets/a02292f1-eaca-4cf6-9e60-094809e8178f" />
+<img width="100%" src="./assets/banner-principal.png" alt="Vitória Camargo — Desenvolvimento Full Stack" />
 
 <!-- ================= TYPING ANIMATION ================= -->
 
@@ -170,6 +170,6 @@ Tecnologias e ferramentas com as quais tenho contato durante minha formação ac
 
 <sub>“Todo projeto é uma oportunidade para aprender, criar e evoluir.”</sub>
 
-<img width="1672" height="291" alt="Banner de despedida — Até a próxima!" src="https://github.com/user-attachments/assets/40c9a4d2-7052-4fd0-a8e0-0c06900bba02" />
+<img width="1672" height="291" src="./assets/banner-despedida.png" alt="Até a próxima!" />
 
 </div>
