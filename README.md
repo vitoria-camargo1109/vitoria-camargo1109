@@ -12,8 +12,7 @@
 <br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=vitoria-camargo1109&label=VISUALIZA%C3%87%C3%95ES&color=9d4edd&style=for-the-badge)
-![Status](https://img.shields.io/badge/STATUS-DISPON%C3%8DVEL-c77dff?style=for-the-badge&logo=statuspage&logoColor=white)
-
+![Status](https://img.shields.io/badge/STATUS-EM%20FORMA%C3%87%C3%83O-c77dff?style=for-the-badge&logo=statuspage&logoColor=white)
 </div>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4px">
