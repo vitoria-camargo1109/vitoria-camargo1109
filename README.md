@@ -95,7 +95,7 @@ Tecnologias e ferramentas com as quais tenho contato durante minha formação ac
 
 **Status:** 🟢 Concluído
 
-[![Repo](https://img.shields.io/badge/VER_REPOSIT%C3%93RIO-9d4edd?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vitoria-camargo1109/projeto_GauchoChurrascaria) [![Deploy](https://img.shields.io/badge/VISUALIZAR_PROJETO-7B2CBF?style=for-the-badge&logo=githubpages&logoColor=white)](https://vitoria-camargo1109.github.io/projeto_GauchoChurrascaria/)
+[![Repo](https://img.shields.io/badge/VER_REPOSIT%C3%93RIO-9d4edd?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vitoria-camargo1109/gaucho-churrascaria) [![Deploy](https://img.shields.io/badge/VISUALIZAR_PROJETO-7B2CBF?style=for-the-badge&logo=githubpages&logoColor=white)](https://vitoria-camargo1109.github.io/gaucho-churrascaria/)
 
 </td>
 </tr>
